@@ -5,3 +5,7 @@
 ## `tags.json`
 
 amplifyで生成したawsリソースのタグにつけるkey,valueを`tags.json`で定義できる。
+
+## `amplify/backend/backend-config.json`
+
+`amplify add auth`とかするとここに追記されてく。
